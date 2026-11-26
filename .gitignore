@@ -1,0 +1,6 @@
+.env
+.venv/
+.venv-x64/
+env/
+__pycache__/
+index_cache.json
